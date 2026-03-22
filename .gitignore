@@ -1,0 +1,8 @@
+data/
+application_data/
+.venv/
+__pycache__/
+*.whl
+*.h5
+*.keras
+.ipynb_checkpoints/
